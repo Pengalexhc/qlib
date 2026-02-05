@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+
+# Node.js
+node_modules/
+.npm
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (large files, download on server)
+data/qlib_data/
+data/backtest_results/
+data/factors/
+
+# Build outputs
+frontend/dist/
+
+# Compressed files
+*.tar.gz
+*.zip
+
+# Specstory
+.specstory/

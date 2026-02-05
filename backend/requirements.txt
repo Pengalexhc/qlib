@@ -1,0 +1,22 @@
+# FastAPI 框架
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Qlib 量化库
+pyqlib>=0.9.0
+
+# 数据处理
+pandas>=2.0.0
+numpy>=1.24.0
+
+# WebSocket
+websockets>=12.0
+
+# 异步任务
+aiofiles>=23.2.0
+
+# 其他工具
+python-multipart>=0.0.6
+python-dotenv>=1.0.0
